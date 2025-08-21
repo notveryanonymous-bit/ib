@@ -1,0 +1,10 @@
+---
+cssclasses: page-white, title-black
+---
+Omur kemiklerinin oluşturduğu omurganın içindeki kanalda yer alan omurilik, yetişkinlerde yaklaşık 45 cm uzunluğunda ve 1 cm çapındadır. Omurilik, beyinde olduğu gibi sert, örümceksi ve ince zar katmanlarıyla korunur. Beyin omurilik sıvısı, omuriliği çevreleyen zarlar arasında da bulunur ve onu dış etkilerden korur. Omuriliğin enine kesitinde dışta ak madde, içte ise kanadını açmış bir kelebek şeklinde boz madde görünür.
+
+Boz maddenin kök (boynuz) adı verilen ikisi önde, ikisi arkada toplam dört çıkıntısı vardır. Duyu organlarından omuriliğe bilgi taşıyan duyu nöronları omuriliğe arka kökten(dorsal) girer. Ön kökten(ventral) çıkan motor nöronlar omurilikte veya beyinde oluşturulan yanıtları tepki organlarına iletilir. Omurganın içinde bulunan sinirlerin geçiş bölgesi olan omuriliğin iki ana görevi beyin ve çevresel sinir sistemi arasında uyartıları iletmek ve bazı refleksleri kontrol etmektir.
+![[Ekran görüntüsü 2024-11-07 193703.png]]Reflekslerin tamamı omurilik tarafından kontrol edilmez. Örneğin hapşırma, yutkunma, nefes alma gibi refleksleri omurilik soğanı; göz bebeğinin büyüyüp küçülmesini ise orta beyin kontrol eder.
+Bununla birlikte bütün duyu nöronlarının impulsları omurilikteki ara nöronlara iletilmeyebilir. Bazıları doğrudan beyne iletilebilir. Bu durumda bilinçli hareketler yapılır. Örneğin yürürken ayak ve bacaklardan gelen duyu nöronları, impulsları beyne iletir ve beyin de bu bilgileri işleyerek ne yapılması
+gerektiğini motor nöronlarıyla bacaktaki kaslara iletir. Ağrı verici durumların tümünde refleks tepkileri görülmeyebilir. Beynin devreye girmesiyle bilinçli yapılan işlemlerde refleks tepkisi verilmez. Örneğin kulak deldirilirken ya da kan aldırılırken batırılan iğne can acıtsa bile kulak ya da kol çekilmez. Çünkü burada beyin devreye girer ve refleksi baskılar.
+İstemli bir hareketle kulak veya kol sabit tutulur.
